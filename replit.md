@@ -9,12 +9,17 @@ A complete PocketMine-MP (Minecraft Bedrock Edition) server core for SkyWars pra
 - **Server Port**: 19132 (UDP)
 - **Game Version**: Minecraft Bedrock v1.21.120
 
-## Recent Changes
+## Recent Changes (November 14, 2025)
 - ✅ Installed PocketMine-MP with proper PHP binaries and extensions
 - ✅ Created complete SkyWarsPractice plugin with all requested features
 - ✅ Set up DevTools for development
 - ✅ Extracted and configured Spellbrook map as arena
 - ✅ Configured server workflow for automatic startup
+- ✅ Fixed critical DuelSystem closure bug (removed undefined variable)
+- ✅ Fixed countdown task cancellation (proper TaskHandler usage)
+- ✅ Added queue infrastructure methods for future expansion
+- ✅ Updated ScoreboardSystem to use dynamic data from config
+- ✅ Added config.yml for server customization settings
 
 ## Project Architecture
 
