@@ -1,0 +1,34 @@
+name: SkyWarsPractice
+version: 1.0.0
+api: 5.0.0
+main: SkyWarsPractice\Main
+author: PocketMine Developer
+description: SkyWars Practice Server Core with Duel System and Arena Management
+
+permissions:
+  skywars.admin:
+    description: Admin permission for all commands
+    default: op
+  skywars.player:
+    description: Player permission for duel and forfeit
+    default: true
+
+commands:
+  world:
+    description: Teleport to different worlds
+    permission: skywars.admin
+  arena:
+    description: Set arena spawn points
+    permission: skywars.admin
+    usage: /arena <set|player1|player2>
+  kit:
+    description: Create and manage kits
+    permission: skywars.admin
+    usage: /kit <gamemode>
+  kbeditor:
+    description: Edit knockback settings
+    permission: skywars.admin
+  ff:
+    description: Forfeit current match
+    permission: skywars.player
+    aliases: [forfeit]

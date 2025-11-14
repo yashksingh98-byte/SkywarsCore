@@ -1,0 +1,10 @@
+# SkyWars Practice Server Configuration
+
+# Server display name shown on scoreboard
+server-name: "Test"
+
+# Maximum number of concurrent matches (to prevent arena conflicts)
+max-concurrent-matches: 1
+
+# Lobby world name
+lobby-world: "lobby"

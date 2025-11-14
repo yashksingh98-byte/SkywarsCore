@@ -1,2 +1,30 @@
+modules = ["php-8.2"]
 [agent]
 expertMode = true
+
+[nix]
+channel = "stable-25_05"
+packages = ["unzip"]
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "PocketMine Server"
+
+[[workflows.workflow]]
+name = "PocketMine Server"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./start_server.sh"
+
+[workflows.workflow.metadata]
+outputType = "console"

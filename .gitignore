@@ -1,0 +1,48 @@
+# PocketMine-MP Server Files
+PocketMine-MP.phar
+start.sh
+bin/
+worlds/
+players/
+plugins/DevTools.phar
+server.properties
+ops.txt
+white-list.txt
+banned-ips.txt
+banned-players.txt
+pocketmine.yml
+
+# Plugin Data
+plugin_data/
+plugins/SkyWarsPractice/plugin_data/
+
+# Logs
+*.log
+server.log
+crashdumps/
+
+# Cache
+cache/
+
+# PHP
+vendor/
+composer.lock
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Replit
+.replit
+.config/
+.cache/
+.upm/
+
+# Keep plugin source
+!plugins/SkyWarsPractice/
+
+# Attached assets (map files already extracted)
+attached_assets/
